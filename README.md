@@ -17,7 +17,7 @@ Computer Science Graduate (Data Science & Computational Intelligence) &nbsp;·&n
 
 I build web systems that real people rely on, and AI models that turn data into decisions.
 
-During my internship at **Pusat Teknologi dan Pengurusan Kriptologi Malaysia (PTPKM)**, I developed and deployed the system behind a national Post-Quantum Cryptography programme, replacing a manual spreadsheet-and-email process with a platform now used by more than 20 companies. Alongside web development, I work with machine learning, computer vision, and language models.
+At **Pusat Teknologi dan Pengurusan Kriptologi Malaysia (PTPKM)**, I developed and deployed SP3-POC PQC, the system behind a national Post-Quantum Cryptography programme, replacing a manual spreadsheet-and-email process with a platform now used by 54 companies. Alongside web development, I work with machine learning, computer vision, and language models.
 
 I'm looking for roles in **Software Engineering, Web Development, AI Engineering, or Data Science**.
 
@@ -28,7 +28,7 @@ I'm looking for roles in **Software Engineering, Web Development, AI Engineering
 <table>
 <tr>
 <td align="center" width="33%">
-<h3>20+</h3>
+<h3>54</h3>
 companies using a live system I built for a national agency
 </td>
 <td align="center" width="33%">
@@ -91,15 +91,17 @@ test accuracy from a cross-validated XGBoost model
 ![AWS S3](https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
 ## Experience
 
-**Software Engineer Intern** · Pusat Teknologi dan Pengurusan Kriptologi Malaysia (PTPKM) · *Mar 2026 – Sep 2026*
-Developed and deployed a production web system for a national Post-Quantum Cryptography programme, from requirements and design through testing, launch, and user support.
+**Software Engineer (Contract)** · Pusat Teknologi dan Pengurusan Kriptologi Malaysia (PTPKM) · *Sep 2026 – Present*
+Run and extend SP3-POC PQC, the live system for Malaysia's national Post-Quantum Cryptography Sandbox, used by 54 companies: new features, releases, security and live bug fixes.
+
+**Software Engineer Intern** · Pusat Teknologi dan Pengurusan Kriptologi Malaysia (PTPKM) · *Mar 2026 – Aug 2026*
+Developed and deployed the system from requirements and design through testing, launch, and user support.
 
 ---
 
